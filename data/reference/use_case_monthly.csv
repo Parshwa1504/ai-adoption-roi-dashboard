@@ -1,0 +1,289 @@
+month,department,use_case,tasks_completed,avg_minutes_saved_per_task,hours_saved
+2026-04,Customer Support,Drafting emails & documents,72,14,16.8
+2026-04,Customer Support,Meeting & call summaries,50,22,18.3
+2026-04,Customer Support,Data analysis & reporting,38,38,24.1
+2026-04,Customer Support,Code assistance & review,44,30,22.0
+2026-04,Customer Support,Research & knowledge search,42,18,12.6
+2026-04,Customer Support,Ticket & case triage,28,9,4.2
+2026-04,Sales,Drafting emails & documents,47,14,11.0
+2026-04,Sales,Meeting & call summaries,30,22,11.0
+2026-04,Sales,Data analysis & reporting,25,38,15.8
+2026-04,Sales,Code assistance & review,27,30,13.5
+2026-04,Sales,Research & knowledge search,28,18,8.4
+2026-04,Sales,Ticket & case triage,16,9,2.4
+2026-04,Marketing,Drafting emails & documents,35,14,8.2
+2026-04,Marketing,Meeting & call summaries,26,22,9.5
+2026-04,Marketing,Data analysis & reporting,19,38,12.0
+2026-04,Marketing,Code assistance & review,21,30,10.5
+2026-04,Marketing,Research & knowledge search,20,18,6.0
+2026-04,Marketing,Ticket & case triage,13,9,2.0
+2026-04,Finance,Drafting emails & documents,23,14,5.4
+2026-04,Finance,Meeting & call summaries,15,22,5.5
+2026-04,Finance,Data analysis & reporting,12,38,7.6
+2026-04,Finance,Code assistance & review,12,30,6.0
+2026-04,Finance,Research & knowledge search,13,18,3.9
+2026-04,Finance,Ticket & case triage,8,9,1.2
+2026-04,HR,Drafting emails & documents,15,14,3.5
+2026-04,HR,Meeting & call summaries,9,22,3.3
+2026-04,HR,Data analysis & reporting,7,38,4.4
+2026-04,HR,Code assistance & review,8,30,4.0
+2026-04,HR,Research & knowledge search,8,18,2.4
+2026-04,HR,Ticket & case triage,5,9,0.8
+2026-04,Engineering,Drafting emails & documents,49,14,11.4
+2026-04,Engineering,Meeting & call summaries,33,22,12.1
+2026-04,Engineering,Data analysis & reporting,27,38,17.1
+2026-04,Engineering,Code assistance & review,31,30,15.5
+2026-04,Engineering,Research & knowledge search,30,18,9.0
+2026-04,Engineering,Ticket & case triage,18,9,2.7
+2026-04,Operations,Drafting emails & documents,9,14,2.1
+2026-04,Operations,Meeting & call summaries,7,22,2.6
+2026-04,Operations,Data analysis & reporting,5,38,3.2
+2026-04,Operations,Code assistance & review,5,30,2.5
+2026-04,Operations,Research & knowledge search,6,18,1.8
+2026-04,Operations,Ticket & case triage,3,9,0.4
+2026-04,Legal,Drafting emails & documents,3,14,0.7
+2026-04,Legal,Meeting & call summaries,2,22,0.7
+2026-04,Legal,Data analysis & reporting,2,38,1.3
+2026-04,Legal,Code assistance & review,2,30,1.0
+2026-04,Legal,Research & knowledge search,2,18,0.6
+2026-04,Legal,Ticket & case triage,1,9,0.2
+2026-05,Customer Support,Drafting emails & documents,143,14,33.4
+2026-05,Customer Support,Meeting & call summaries,105,22,38.5
+2026-05,Customer Support,Data analysis & reporting,78,38,49.4
+2026-05,Customer Support,Code assistance & review,80,30,40.0
+2026-05,Customer Support,Research & knowledge search,83,18,24.9
+2026-05,Customer Support,Ticket & case triage,55,9,8.2
+2026-05,Sales,Drafting emails & documents,89,14,20.8
+2026-05,Sales,Meeting & call summaries,59,22,21.6
+2026-05,Sales,Data analysis & reporting,46,38,29.1
+2026-05,Sales,Code assistance & review,54,30,27.0
+2026-05,Sales,Research & knowledge search,55,18,16.5
+2026-05,Sales,Ticket & case triage,32,9,4.8
+2026-05,Marketing,Drafting emails & documents,74,14,17.3
+2026-05,Marketing,Meeting & call summaries,48,22,17.6
+2026-05,Marketing,Data analysis & reporting,37,38,23.4
+2026-05,Marketing,Code assistance & review,45,30,22.5
+2026-05,Marketing,Research & knowledge search,42,18,12.6
+2026-05,Marketing,Ticket & case triage,28,9,4.2
+2026-05,Finance,Drafting emails & documents,46,14,10.7
+2026-05,Finance,Meeting & call summaries,32,22,11.7
+2026-05,Finance,Data analysis & reporting,23,38,14.6
+2026-05,Finance,Code assistance & review,28,30,14.0
+2026-05,Finance,Research & knowledge search,28,18,8.4
+2026-05,Finance,Ticket & case triage,18,9,2.7
+2026-05,HR,Drafting emails & documents,22,14,5.1
+2026-05,HR,Meeting & call summaries,15,22,5.5
+2026-05,HR,Data analysis & reporting,12,38,7.6
+2026-05,HR,Code assistance & review,13,30,6.5
+2026-05,HR,Research & knowledge search,13,18,3.9
+2026-05,HR,Ticket & case triage,9,9,1.4
+2026-05,Engineering,Drafting emails & documents,129,14,30.1
+2026-05,Engineering,Meeting & call summaries,77,22,28.2
+2026-05,Engineering,Data analysis & reporting,66,38,41.8
+2026-05,Engineering,Code assistance & review,74,30,37.0
+2026-05,Engineering,Research & knowledge search,80,18,24.0
+2026-05,Engineering,Ticket & case triage,51,9,7.6
+2026-05,Operations,Drafting emails & documents,21,14,4.9
+2026-05,Operations,Meeting & call summaries,14,22,5.1
+2026-05,Operations,Data analysis & reporting,10,38,6.3
+2026-05,Operations,Code assistance & review,11,30,5.5
+2026-05,Operations,Research & knowledge search,11,18,3.3
+2026-05,Operations,Ticket & case triage,7,9,1.0
+2026-05,Legal,Drafting emails & documents,11,14,2.6
+2026-05,Legal,Meeting & call summaries,6,22,2.2
+2026-05,Legal,Data analysis & reporting,5,38,3.2
+2026-05,Legal,Code assistance & review,6,30,3.0
+2026-05,Legal,Research & knowledge search,6,18,1.8
+2026-05,Legal,Ticket & case triage,4,9,0.6
+2026-06,Customer Support,Drafting emails & documents,315,14,73.5
+2026-06,Customer Support,Meeting & call summaries,214,22,78.5
+2026-06,Customer Support,Data analysis & reporting,170,38,107.7
+2026-06,Customer Support,Code assistance & review,185,30,92.5
+2026-06,Customer Support,Research & knowledge search,181,18,54.3
+2026-06,Customer Support,Ticket & case triage,120,9,18.0
+2026-06,Sales,Drafting emails & documents,191,14,44.6
+2026-06,Sales,Meeting & call summaries,125,22,45.8
+2026-06,Sales,Data analysis & reporting,102,38,64.6
+2026-06,Sales,Code assistance & review,110,30,55.0
+2026-06,Sales,Research & knowledge search,120,18,36.0
+2026-06,Sales,Ticket & case triage,71,9,10.6
+2026-06,Marketing,Drafting emails & documents,153,14,35.7
+2026-06,Marketing,Meeting & call summaries,107,22,39.2
+2026-06,Marketing,Data analysis & reporting,76,38,48.1
+2026-06,Marketing,Code assistance & review,91,30,45.5
+2026-06,Marketing,Research & knowledge search,99,18,29.7
+2026-06,Marketing,Ticket & case triage,57,9,8.6
+2026-06,Finance,Drafting emails & documents,94,14,21.9
+2026-06,Finance,Meeting & call summaries,64,22,23.5
+2026-06,Finance,Data analysis & reporting,44,38,27.9
+2026-06,Finance,Code assistance & review,56,30,28.0
+2026-06,Finance,Research & knowledge search,52,18,15.6
+2026-06,Finance,Ticket & case triage,34,9,5.1
+2026-06,HR,Drafting emails & documents,59,14,13.8
+2026-06,HR,Meeting & call summaries,41,22,15.0
+2026-06,HR,Data analysis & reporting,32,38,20.3
+2026-06,HR,Code assistance & review,37,30,18.5
+2026-06,HR,Research & knowledge search,36,18,10.8
+2026-06,HR,Ticket & case triage,21,9,3.2
+2026-06,Engineering,Drafting emails & documents,255,14,59.5
+2026-06,Engineering,Meeting & call summaries,191,22,70.0
+2026-06,Engineering,Data analysis & reporting,153,38,96.9
+2026-06,Engineering,Code assistance & review,165,30,82.5
+2026-06,Engineering,Research & knowledge search,169,18,50.7
+2026-06,Engineering,Ticket & case triage,106,9,15.9
+2026-06,Operations,Drafting emails & documents,40,14,9.3
+2026-06,Operations,Meeting & call summaries,27,22,9.9
+2026-06,Operations,Data analysis & reporting,22,38,13.9
+2026-06,Operations,Code assistance & review,24,30,12.0
+2026-06,Operations,Research & knowledge search,25,18,7.5
+2026-06,Operations,Ticket & case triage,15,9,2.2
+2026-06,Legal,Drafting emails & documents,18,14,4.2
+2026-06,Legal,Meeting & call summaries,12,22,4.4
+2026-06,Legal,Data analysis & reporting,10,38,6.3
+2026-06,Legal,Code assistance & review,11,30,5.5
+2026-06,Legal,Research & knowledge search,11,18,3.3
+2026-06,Legal,Ticket & case triage,7,9,1.0
+2026-07,Customer Support,Drafting emails & documents,373,14,87.0
+2026-07,Customer Support,Meeting & call summaries,235,22,86.2
+2026-07,Customer Support,Data analysis & reporting,165,38,104.5
+2026-07,Customer Support,Code assistance & review,206,30,103.0
+2026-07,Customer Support,Research & knowledge search,226,18,67.8
+2026-07,Customer Support,Ticket & case triage,129,9,19.4
+2026-07,Sales,Drafting emails & documents,198,14,46.2
+2026-07,Sales,Meeting & call summaries,136,22,49.9
+2026-07,Sales,Data analysis & reporting,106,38,67.1
+2026-07,Sales,Code assistance & review,120,30,60.0
+2026-07,Sales,Research & knowledge search,117,18,35.1
+2026-07,Sales,Ticket & case triage,71,9,10.6
+2026-07,Marketing,Drafting emails & documents,150,14,35.0
+2026-07,Marketing,Meeting & call summaries,106,22,38.9
+2026-07,Marketing,Data analysis & reporting,83,38,52.6
+2026-07,Marketing,Code assistance & review,88,30,44.0
+2026-07,Marketing,Research & knowledge search,92,18,27.6
+2026-07,Marketing,Ticket & case triage,58,9,8.7
+2026-07,Finance,Drafting emails & documents,89,14,20.8
+2026-07,Finance,Meeting & call summaries,61,22,22.4
+2026-07,Finance,Data analysis & reporting,49,38,31.0
+2026-07,Finance,Code assistance & review,54,30,27.0
+2026-07,Finance,Research & knowledge search,54,18,16.2
+2026-07,Finance,Ticket & case triage,32,9,4.8
+2026-07,HR,Drafting emails & documents,62,14,14.5
+2026-07,HR,Meeting & call summaries,45,22,16.5
+2026-07,HR,Data analysis & reporting,35,38,22.2
+2026-07,HR,Code assistance & review,36,30,18.0
+2026-07,HR,Research & knowledge search,41,18,12.3
+2026-07,HR,Ticket & case triage,24,9,3.6
+2026-07,Engineering,Drafting emails & documents,236,14,55.1
+2026-07,Engineering,Meeting & call summaries,177,22,64.9
+2026-07,Engineering,Data analysis & reporting,138,38,87.4
+2026-07,Engineering,Code assistance & review,146,30,73.0
+2026-07,Engineering,Research & knowledge search,148,18,44.4
+2026-07,Engineering,Ticket & case triage,89,9,13.4
+2026-07,Operations,Drafting emails & documents,43,14,10.0
+2026-07,Operations,Meeting & call summaries,29,22,10.6
+2026-07,Operations,Data analysis & reporting,22,38,13.9
+2026-07,Operations,Code assistance & review,27,30,13.5
+2026-07,Operations,Research & knowledge search,26,18,7.8
+2026-07,Operations,Ticket & case triage,16,9,2.4
+2026-07,Legal,Drafting emails & documents,19,14,4.4
+2026-07,Legal,Meeting & call summaries,12,22,4.4
+2026-07,Legal,Data analysis & reporting,10,38,6.3
+2026-07,Legal,Code assistance & review,11,30,5.5
+2026-07,Legal,Research & knowledge search,11,18,3.3
+2026-07,Legal,Ticket & case triage,7,9,1.0
+2026-08,Customer Support,Drafting emails & documents,440,14,102.7
+2026-08,Customer Support,Meeting & call summaries,305,22,111.8
+2026-08,Customer Support,Data analysis & reporting,221,38,140.0
+2026-08,Customer Support,Code assistance & review,265,30,132.5
+2026-08,Customer Support,Research & knowledge search,259,18,77.7
+2026-08,Customer Support,Ticket & case triage,183,9,27.4
+2026-08,Sales,Drafting emails & documents,253,14,59.0
+2026-08,Sales,Meeting & call summaries,179,22,65.6
+2026-08,Sales,Data analysis & reporting,145,38,91.8
+2026-08,Sales,Code assistance & review,162,30,81.0
+2026-08,Sales,Research & knowledge search,149,18,44.7
+2026-08,Sales,Ticket & case triage,101,9,15.2
+2026-08,Marketing,Drafting emails & documents,201,14,46.9
+2026-08,Marketing,Meeting & call summaries,134,22,49.1
+2026-08,Marketing,Data analysis & reporting,107,38,67.8
+2026-08,Marketing,Code assistance & review,121,30,60.5
+2026-08,Marketing,Research & knowledge search,113,18,33.9
+2026-08,Marketing,Ticket & case triage,73,9,11.0
+2026-08,Finance,Drafting emails & documents,118,14,27.5
+2026-08,Finance,Meeting & call summaries,80,22,29.3
+2026-08,Finance,Data analysis & reporting,65,38,41.2
+2026-08,Finance,Code assistance & review,75,30,37.5
+2026-08,Finance,Research & knowledge search,73,18,21.9
+2026-08,Finance,Ticket & case triage,44,9,6.6
+2026-08,HR,Drafting emails & documents,80,14,18.7
+2026-08,HR,Meeting & call summaries,52,22,19.1
+2026-08,HR,Data analysis & reporting,41,38,26.0
+2026-08,HR,Code assistance & review,45,30,22.5
+2026-08,HR,Research & knowledge search,46,18,13.8
+2026-08,HR,Ticket & case triage,30,9,4.5
+2026-08,Engineering,Drafting emails & documents,401,14,93.6
+2026-08,Engineering,Meeting & call summaries,267,22,97.9
+2026-08,Engineering,Data analysis & reporting,210,38,133.0
+2026-08,Engineering,Code assistance & review,241,30,120.5
+2026-08,Engineering,Research & knowledge search,230,18,69.0
+2026-08,Engineering,Ticket & case triage,148,9,22.2
+2026-08,Operations,Drafting emails & documents,66,14,15.4
+2026-08,Operations,Meeting & call summaries,44,22,16.1
+2026-08,Operations,Data analysis & reporting,36,38,22.8
+2026-08,Operations,Code assistance & review,41,30,20.5
+2026-08,Operations,Research & knowledge search,39,18,11.7
+2026-08,Operations,Ticket & case triage,25,9,3.8
+2026-08,Legal,Drafting emails & documents,26,14,6.1
+2026-08,Legal,Meeting & call summaries,16,22,5.9
+2026-08,Legal,Data analysis & reporting,14,38,8.9
+2026-08,Legal,Code assistance & review,16,30,8.0
+2026-08,Legal,Research & knowledge search,17,18,5.1
+2026-08,Legal,Ticket & case triage,10,9,1.5
+2026-09,Customer Support,Drafting emails & documents,378,14,88.2
+2026-09,Customer Support,Meeting & call summaries,284,22,104.1
+2026-09,Customer Support,Data analysis & reporting,204,38,129.2
+2026-09,Customer Support,Code assistance & review,252,30,126.0
+2026-09,Customer Support,Research & knowledge search,240,18,72.0
+2026-09,Customer Support,Ticket & case triage,148,9,22.2
+2026-09,Sales,Drafting emails & documents,212,14,49.5
+2026-09,Sales,Meeting & call summaries,151,22,55.4
+2026-09,Sales,Data analysis & reporting,112,38,70.9
+2026-09,Sales,Code assistance & review,127,30,63.5
+2026-09,Sales,Research & knowledge search,120,18,36.0
+2026-09,Sales,Ticket & case triage,83,9,12.4
+2026-09,Marketing,Drafting emails & documents,155,14,36.2
+2026-09,Marketing,Meeting & call summaries,106,22,38.9
+2026-09,Marketing,Data analysis & reporting,87,38,55.1
+2026-09,Marketing,Code assistance & review,89,30,44.5
+2026-09,Marketing,Research & knowledge search,93,18,27.9
+2026-09,Marketing,Ticket & case triage,59,9,8.8
+2026-09,Finance,Drafting emails & documents,105,14,24.5
+2026-09,Finance,Meeting & call summaries,66,22,24.2
+2026-09,Finance,Data analysis & reporting,58,38,36.7
+2026-09,Finance,Code assistance & review,65,30,32.5
+2026-09,Finance,Research & knowledge search,68,18,20.4
+2026-09,Finance,Ticket & case triage,44,9,6.6
+2026-09,HR,Drafting emails & documents,65,14,15.2
+2026-09,HR,Meeting & call summaries,46,22,16.9
+2026-09,HR,Data analysis & reporting,36,38,22.8
+2026-09,HR,Code assistance & review,41,30,20.5
+2026-09,HR,Research & knowledge search,40,18,12.0
+2026-09,HR,Ticket & case triage,25,9,3.8
+2026-09,Engineering,Drafting emails & documents,301,14,70.2
+2026-09,Engineering,Meeting & call summaries,193,22,70.8
+2026-09,Engineering,Data analysis & reporting,167,38,105.8
+2026-09,Engineering,Code assistance & review,181,30,90.5
+2026-09,Engineering,Research & knowledge search,179,18,53.7
+2026-09,Engineering,Ticket & case triage,101,9,15.2
+2026-09,Operations,Drafting emails & documents,50,14,11.7
+2026-09,Operations,Meeting & call summaries,33,22,12.1
+2026-09,Operations,Data analysis & reporting,27,38,17.1
+2026-09,Operations,Code assistance & review,32,30,16.0
+2026-09,Operations,Research & knowledge search,32,18,9.6
+2026-09,Operations,Ticket & case triage,19,9,2.8
+2026-09,Legal,Drafting emails & documents,21,14,4.9
+2026-09,Legal,Meeting & call summaries,15,22,5.5
+2026-09,Legal,Data analysis & reporting,10,38,6.3
+2026-09,Legal,Code assistance & review,13,30,6.5
+2026-09,Legal,Research & knowledge search,13,18,3.9
+2026-09,Legal,Ticket & case triage,8,9,1.2

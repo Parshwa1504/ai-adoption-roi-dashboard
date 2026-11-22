@@ -1,0 +1,9 @@
+department,employees,seats,weekly_active_users,adoption_pct
+Engineering,260,120,107,89.2
+Marketing,90,70,62,88.6
+Customer Support,240,150,132,88.0
+Sales,180,110,83,75.5
+HR,60,35,25,71.4
+Finance,110,60,36,60.0
+Legal,40,15,9,60.0
+Operations,200,40,18,45.0

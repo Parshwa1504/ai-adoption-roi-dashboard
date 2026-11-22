@@ -1,0 +1,4 @@
+ai_roi.db
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/

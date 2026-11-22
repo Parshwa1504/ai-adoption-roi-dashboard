@@ -1,0 +1,6 @@
+Rows received: 214
+Duplicate rows removed: 6
+Rows with unknown department: 0
+Out-of-range weekly_active_users flagged: 2
+Missing / invalid values imputed (previous-week carry-forward): 6
+Completeness: 208 of 208 expected rows -> PASS
